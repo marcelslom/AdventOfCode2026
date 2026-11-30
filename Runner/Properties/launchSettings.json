@@ -1,0 +1,20 @@
+{
+  "profiles": {
+    "Part 1 Example": {
+      "commandName": "Project",
+      "commandLineArgs": "part1 example"
+    },
+    "Part 1 Real": {
+      "commandName": "Project",
+      "commandLineArgs": "part1 real"
+    },
+    "Part 2 Example": {
+      "commandName": "Project",
+      "commandLineArgs": "part2 example"
+    },
+    "Part 2 Real": {
+      "commandName": "Project",
+      "commandLineArgs": "part2 real"
+    }
+  }
+}
